@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7fb">
+    <title>Webwise - Front-end quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Webwise quiz home"><span class="brand-mark" aria-hidden="true">W</span>webwise<span class="brand-light">/quiz</span></a>
+        <span class="edition">FRONT-END FUNDAMENTALS <span class="edition-dot"></span></span>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="spark" aria-hidden="true">✦</span> A QUICK KNOWLEDGE CHECK</p>
+            <h1>How well do you<br><span>know the web?</span></h1>
+            <p>Eight questions. Three building blocks. One chance to beat your best.</p>
+            <div class="hero-meta"><span><b>08</b> questions</span><i></i><span><b>~4</b> minutes</span><i></i><span><b>HTML · CSS · JS</b></span></div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-back"></div><div class="orbit orbit-front"></div>
+            <div class="planet"><span>&lt;/&gt;</span></div><b class="float-dot dot-one"></b><b class="float-dot dot-two"></b>
+          </div>
+        </section>
+
+        <section class="quiz-layout" aria-label="Front-end quiz">
+          <aside class="quiz-aside">
+            <div class="aside-card">
+              <span class="aside-icon" aria-hidden="true">◎</span>
+              <p class="eyebrow">YOUR RUN</p>
+              <h2>Think it through.</h2>
+              <p>Choose the best answer. You can review a short explanation before moving on.</p>
+              <div class="topic-list"><span><i class="topic html"></i>HTML <b>03</b></span><span><i class="topic css"></i>CSS <b>02</b></span><span><i class="topic js"></i>JavaScript <b>03</b></span></div>
+            </div>
+            <div class="tip-card"><span aria-hidden="true">✳</span><p><strong>Small tip</strong> Read each option carefully. Some questions test the “why,” not just the syntax.</p></div>
+          </aside>
+
+          <section class="quiz-card" aria-labelledby="question-title">
+            <div class="quiz-topline"><span id="question-topic" class="topic-pill">HTML</span><span id="question-count">Question 1 of 8</span></div>
+            <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><span id="progress-fill"></span></div>
+            <p class="question-kicker" id="question-kicker">FOUNDATION 01</p>
+            <h2 id="question-title"></h2>
+            <div class="answer-list" id="answer-list" role="group" aria-labelledby="question-title"></div>
+            <div class="feedback" id="feedback" aria-live="polite" hidden></div>
+            <div class="quiz-actions"><span class="keyboard-hint">Pick one answer to continue</span><button class="next-button" id="next-button" type="button" disabled>Check answer <span aria-hidden="true">→</span></button></div>
+          </section>
+        </section>
+        <footer class="footer"><span>Made for curious minds.</span><button id="restart-link" type="button">Restart quiz</button></footer>
+      </main>
+    </div>
+  </body>
+</html>
